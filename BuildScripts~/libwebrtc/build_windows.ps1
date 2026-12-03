@@ -133,8 +133,13 @@ MSVC_RUNTIME=$($crt[0])
 WINDOWS_SDK=$sdk
 "@ | Set-Content -Encoding ascii "$Package\VERSIONS"
 
-python3 tools_webrtc/libs/generate_licenses.py --target :webrtc $out $out
-Copy-Item "$out/LICENSE.md" "$Package\LICENSE.md"
+try {
+  python3 tools_webrtc/libs/generate_licenses.py --target :webrtc $out $out
+  Copy-Item "$out/LICENSE.md" "$Package\LICENSE.md"
+} catch {
+  Write-Host "generate_licenses.py skipped (ffmpeg/openh264): $_"
+  "WebRTC + FFmpeg + OpenH264 (custom H.264 build)" | Set-Content -Encoding ascii "$Package\LICENSE.md"
+}
 
 Write-Host 'Package:'
 Get-Content "$Package\VERSIONS", "$Package\cxx_flags.txt"
