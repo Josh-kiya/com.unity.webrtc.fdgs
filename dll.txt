@@ -1,0 +1,46 @@
+
+         173 number of names
+Exported std::__Cr symbols: 0
+
+Dump of file Runtime\Plugins\x86_64\webrtc.dll
+
+File Type: DLL
+
+  Image has the following dependencies:
+
+    ole32.dll
+    KERNEL32.dll
+    WS2_32.dll
+    USER32.dll
+    WINMM.dll
+    IPHLPAPI.DLL
+    msdmo.dll
+    dbghelp.dll
+
+  Image has the following delay load dependencies:
+
+    nvcuda.dll
+    nvEncodeAPI64.dll
+    nvcuvid.dll
+
+  Summary
+
+      1DD000 .data
+        1000 .fptable
+        1000 .nvFatBi
+        3000 .nv_fatb
+       46000 .pdata
+      275000 .rdata
+        F000 .reloc
+        1000 .rodata
+        1000 .rsrc
+     1207000 .text
+        3000 .tls
+        1000 _RDATA
+        1000 malloc_h
+
+
+Name          : webrtc.dll
+Length        : 21988352
+LastWriteTime : 12/3/2026 9:48:44 AM
+
