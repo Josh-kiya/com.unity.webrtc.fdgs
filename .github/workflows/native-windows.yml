@@ -26,8 +26,8 @@ concurrency:
 
 env:
   # Keep in sync with BuildScripts~/build_plugin_win.cmd.
-  LIBWEBRTC_URL: https://github.com/FireDragonGameStudio/com.unity.webrtc.fdgs/releases/download/libwebrtc-M156/webrtc-win.zip
-  LIBWEBRTC_SHA256: 469f828dd72df5097b1dd9c7772cd24624584cf13b755a102a84a65ed86d189b
+  LIBWEBRTC_URL: https://github.com/Josh-kiya/com.unity.webrtc.fdgs/releases/download/libwebrtc-M156/webrtc-win.zip
+  LIBWEBRTC_SHA256: 349324239608fea59a333428f4b3d25b2b54abdcbf37d8c144c8cedd587dfe0f
   VULKAN_SDK_VERSION: '1.4.304.1'
   BUILD_DIR: Plugin~/out/build/x64-windows
   CONFIG: Release
