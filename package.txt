@@ -1,0 +1,74 @@
+## disk
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  150G  123G   28G  82% /
+D:                    150G   19G  132G  13% /d
+## package files
+-rw-r--r-- 1 runneradmin 197121 329 Dec  3 08:12 ./args.gn
+-rw-r--r-- 1 runneradmin 197121 812 Dec  3 08:42 ./cxx_flags.txt
+-rw-r--r-- 1 runneradmin 197121 150 Dec  3 08:42 ./gn_cflags_cc.txt
+-rw-r--r-- 1 runneradmin 197121 1201 Dec  3 08:42 ./gn_defines.txt
+-rw-r--r-- 1 runneradmin 197121 196064 Dec  3 08:07 ./lib/x64/clang_rt.builtins-x86_64.lib
+-rw-r--r-- 1 runneradmin 197121 103820768 Dec  3 08:41 ./lib/x64/webrtc.lib
+-rw-r--r-- 1 runneradmin 197121 464 Dec  3 08:41 ./libs.txt
+-rw-r--r-- 1 runneradmin 197121 239 Dec  3 08:42 ./VERSIONS
+## include size
+420M	D:\a\_temp/package/include
+## VERSIONS
+WEBRTC_BRANCH=branch-heads/8078
+WEBRTC_COMMIT=19576e37870bfe5a0a910a32f98ff411f722f43a
+LIBCXX_COMMIT=97b436da4c33663581d394f4ee0a5977fc38c2f4
+CLANG_REVISION=llvmorg-24-init-7747-g62397f8b-31
+MSVC_RUNTIME=/MT
+WINDOWS_SDK=10.0.28000.0
+## cxx_flags.txt
+/external:I${WEBRTC_INCLUDE_DIR}/buildtools/third_party/libc++ /external:I${WEBRTC_INCLUDE_DIR}/third_party/libc++/src/include /DCR_CLANG_REVISION="llvmorg-24-init-7747-g62397f8b-31" /D_LIBCPP_HARDENING_MODE=_LIBCPP_HARDENING_MODE_EXTENSIVE /D_LIBCPP_DISABLE_VISIBILITY_ANNOTATIONS /D_LIBCPP_INSTRUMENTED_WITH_ASAN=0 /DCR_LIBCXX_REVISION=97b436da4c33663581d394f4ee0a5977fc38c2f4 /DWEBRTC_ENABLE_PROTOBUF=1 /DWEBRTC_STRICT_FIELD_TRIALS=0 /DWEBRTC_INCLUDE_INTERNAL_AUDIO_DEVICE /DRTC_ENABLE_VP9 /DRTC_ENABLE_H265 /DRTC_DAV1D_IN_INTERNAL_DECODER_FACTORY /DWEBRTC_HAVE_SCTP /DWEBRTC_USE_H264 /DWEBRTC_ENCODER_PSNR_STATS /DWEBRTC_LIBRARY_IMPL /DWEBRTC_ENABLE_AVX2 /DRTC_ENABLE_WIN_WGC /DWEBRTC_DEPRECATE_PLAN_B /DWEBRTC_WITHOUT_RUST /DWEBRTC_NON_STATIC_TRACE_EVENT_HANDLERS=0 /DWEBRTC_WIN /DABSL_ALLOCATOR_NOTHROW=1
+## libs.txt
+advapi32.lib
+amstrmid.lib
+bcrypt.lib
+clang_rt.builtins-x86_64.lib
+comdlg32.lib
+crypt32.lib
+d3d11.lib
+dbghelp.lib
+dmoguids.lib
+dnsapi.lib
+dwmapi.lib
+dxgi.lib
+gdi32.lib
+iphlpapi.lib
+kernel32.lib
+msdmo.lib
+msimg32.lib
+odbc32.lib
+odbccp32.lib
+ole32.lib
+oleaut32.lib
+secur32.lib
+shcore.lib
+shell32.lib
+shlwapi.lib
+strmiids.lib
+user32.lib
+usp10.lib
+uuid.lib
+version.lib
+wininet.lib
+winmm.lib
+winspool.lib
+wmcodecdspuuid.lib
+ws2_32.lib
+## webrtc.lib
+defined text symbols: 53174
+defined std::__Cr text symbols (libc++): 14972
+## sample libc++ symbols
+00000000 T .weak.?__libcpp_verbose_abort@__Cr@std@@YAXPEBDZZ.default.vfprintf
+00000000 T ??1?$valarray@_K@__Cr@std@@QEAA@XZ
+00000000 T ?__init@gslice@__Cr@std@@AEAAX_K@Z
+00000000 T ?resize@?$valarray@_K@__Cr@std@@QEAAX_K0@Z
+00000000 T ??0?$__thread_specific_ptr@V__thread_struct@__Cr@std@@@__Cr@std@@AEAA@XZ
+00000000 T ??0__thread_struct@__Cr@std@@QEAA@XZ
+00000000 T ??1__thread_struct@__Cr@std@@QEAA@XZ
+00000000 T ??1__thread_struct_imp@__Cr@std@@QEAA@XZ
+00000000 T ??1thread@__Cr@std@@QEAA@XZ
+00000000 T ??R<lambda_2>@?0???$emplace_back@AEBQEAV__assoc_sub_state@__Cr@std@@@?$vector@PEAV__assoc_sub_state@__Cr@std@@V?$__hidden_allocator@PEAV__assoc_sub_state@__Cr@std@@@23@@__Cr@std@@QEAAAEAPEAV__assoc_sub_state@23@AEBQEAV423@@Z@QEBA?A?<auto>@@XZ
